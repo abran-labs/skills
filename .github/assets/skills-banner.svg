@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="380" viewBox="0 0 1800 380" role="img" aria-labelledby="title desc">
   <title id="title">Skills</title>
-  <desc id="desc">Skills wordmark beside a branch splitting off a main line and merging back.</desc>
+  <desc id="desc">Skills wordmark beside a stack of three books.</desc>
   <defs>
     <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#e4e6ea"/><stop offset="1" stop-color="#96989d"/>
@@ -15,12 +15,9 @@
   <g transform="translate(354 78)">
     <rect width="224" height="224" rx="8" fill="none" stroke="url(#frame)" stroke-width="7"/>
     <rect x="22" y="22" width="180" height="180" rx="4" fill="none" stroke="#3a3c41" stroke-width="2"/>
-    <path d="M76 44V180" fill="none" stroke="#e4e6ea" stroke-width="9" stroke-linecap="round"/>
-    <path d="M76 152H122Q150 152 150 124V100Q150 72 122 72H76" fill="none" stroke="#e0915c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" opacity=".34"/>
-    <path d="M76 152H122Q150 152 150 124V100Q150 72 122 72H76" fill="none" stroke="#e0915c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="76" cy="72" r="13" fill="#0f1013" stroke="#e4e6ea" stroke-width="8"/>
-    <circle cx="76" cy="152" r="13" fill="#0f1013" stroke="#e4e6ea" stroke-width="8"/>
-    <circle cx="150" cy="112" r="13" fill="#0f1013" stroke="#e0915c" stroke-width="8"/>
+    <path d="M170 94H60Q46 94 46 112Q46 130 60 130H170M160 94V130M182 138H68Q54 138 54 156Q54 174 68 174H182M172 138V174" fill="none" stroke="#e4e6ea" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M166 50H76Q62 50 62 68Q62 86 76 86H166M156 50V86" fill="none" stroke="#e0915c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" opacity=".34"/>
+    <path d="M166 50H76Q62 50 62 68Q62 86 76 86H166M156 50V86" fill="none" stroke="#e0915c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <g fill="#e4e6ea">
     <text x="646" y="190" font-family="Inter, Arial, sans-serif" font-size="126" font-weight="600" letter-spacing="-5">Skills</text>

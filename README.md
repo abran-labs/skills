@@ -1,4 +1,4 @@
-![Skills banner showing a branch splitting off and merging back beside the name](.github/assets/skills-banner.svg)
+![Skills banner showing a stack of three books beside the name](.github/assets/skills-banner.svg)
 
 ## Get started
 
