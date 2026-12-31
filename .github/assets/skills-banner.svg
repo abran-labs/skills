@@ -15,9 +15,27 @@
   <g transform="translate(354 78)">
     <rect width="224" height="224" rx="8" fill="none" stroke="url(#frame)" stroke-width="7"/>
     <rect x="22" y="22" width="180" height="180" rx="4" fill="none" stroke="#3a3c41" stroke-width="2"/>
-    <path d="M170 94H60Q46 94 46 112Q46 130 60 130H170M160 94V130M182 138H68Q54 138 54 156Q54 174 68 174H182M172 138V174" fill="none" stroke="#e4e6ea" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M166 50H76Q62 50 62 68Q62 86 76 86H166M156 50V86" fill="none" stroke="#e0915c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" opacity=".34"/>
-    <path d="M166 50H76Q62 50 62 68Q62 86 76 86H166M156 50V86" fill="none" stroke="#e0915c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="100,96 184,138 184,162 124,192 40,150 40,126" fill="#0f1013" stroke="#0f1013" stroke-width="7" stroke-linejoin="round"/>
+    <polygon points="100,96 184,138 124,168 40,126" fill="#96989d"/>
+    <polygon points="40,126 124,168 124,192 40,150" fill="#6b6d73"/>
+    <polygon points="124,168 184,138 184,162 124,192" fill="#6b6d73"/>
+    <polygon points="128,171 184,143 184,157 128,185" fill="#e4e6ea"/>
+    <polygon points="52,132 58,135 58,159 52,156" fill="#96989d"/>
+    <polygon points="106,159 112,162 112,186 106,183" fill="#96989d"/>
+    <polygon points="103,71 183,111 183,135 127,163 47,123 47,99" fill="#0f1013" stroke="#0f1013" stroke-width="7" stroke-linejoin="round"/>
+    <polygon points="103,71 183,111 127,139 47,99" fill="#e4e6ea"/>
+    <polygon points="47,99 127,139 127,163 47,123" fill="#b4b6bb"/>
+    <polygon points="127,139 183,111 183,135 127,163" fill="#b4b6bb"/>
+    <polygon points="131,142 183,116 183,130 131,156" fill="#f7f8fa"/>
+    <polygon points="59,105 65,108 65,132 59,129" fill="#e4e6ea"/>
+    <polygon points="109,130 115,133 115,157 109,154" fill="#e4e6ea"/>
+    <polygon points="99,45.5 175,83.5 175,107.5 121,134.5 45,96.5 45,72.5" fill="#0f1013" stroke="#0f1013" stroke-width="7" stroke-linejoin="round"/>
+    <polygon points="99,45.5 175,83.5 121,110.5 45,72.5" fill="#e0915c"/>
+    <polygon points="45,72.5 121,110.5 121,134.5 45,96.5" fill="#b06a3c"/>
+    <polygon points="121,110.5 175,83.5 175,107.5 121,134.5" fill="#b06a3c"/>
+    <polygon points="125,113.5 175,88.5 175,102.5 125,127.5" fill="#f3e3d8"/>
+    <polygon points="57,78.5 63,81.5 63,105.5 57,102.5" fill="#e0915c"/>
+    <polygon points="103,101.5 109,104.5 109,128.5 103,125.5" fill="#e0915c"/>
   </g>
   <g fill="#e4e6ea">
     <text x="646" y="190" font-family="Inter, Arial, sans-serif" font-size="126" font-weight="600" letter-spacing="-5">Skills</text>
