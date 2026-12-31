@@ -5,13 +5,7 @@
 Paste this prompt into your coding agent:
 
 ```text
-Install the git skill from https://github.com/abran-labs/skills for all my projects, then add a rule to my global agent instructions to load it before changing files in any project.
-```
-
-Or install it yourself:
-
-```sh
-npx skills add abran-labs/skills --skill git -g
+Set up Abran's skills from https://github.com/abran-labs/skills for all my projects.
 ```
 
 ## All skills
