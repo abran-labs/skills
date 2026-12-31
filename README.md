@@ -10,6 +10,6 @@ Set up Abran's skills from https://github.com/abran-labs/skills for all my proje
 
 ## All skills
 
-| Skill | Description | Say |
+| Skill | Description | Install |
 | --- | --- | --- |
-| [Git](skills/git/SKILL.md) | Branches, commits, PRs, releases and GitHub Actions | "Lock it in", "Release it", "Commit surgically" |
+| [Git](skills/git/SKILL.md) | Branches, commits, PRs, releases and GitHub Actions | `npx skills add abran-labs/skills --skill git -g` |
