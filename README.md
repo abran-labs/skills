@@ -1,4 +1,4 @@
-![Skills banner showing a stack of three books beside the name](.github/assets/skills-banner.svg)
+![Skills banner showing a stack of three books beside the name](.github/assets/skills-books-banner.svg)
 
 ## Get started
 
