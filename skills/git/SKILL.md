@@ -40,9 +40,20 @@ Not projects, so no repo: dotfiles and system config, one-off scripts and scratc
 
 ## Where work goes
 
-- Small change (tweak, one-liner, doc) → directly on the integration branch. Leave it uncommitted while the user is reviewing; commit when they approve or say lock it in.
-- Anything multi-step → branch `feat|fix/<issue-id>-slug` off the integration branch (lowercase id, e.g. `fix/app-91-login-fade`; no issue → just the slug). Commit each finished step and keep the branch pushed.
-- One checkout: `git switch`. No worktrees unless the user asks for parallel work.
+Straight on the integration branch, whatever the size. No branch and no PR: with one person and one agent, they only add steps.
+
+- Commit and push each finished step. What the user is still reviewing stays uncommitted until they approve it or say lock it in.
+- Pushing would put it live (the host deploys from this branch) → commit, but push only once they're happy.
+
+Make a branch only when:
+
+- the user or the repo's rules ask for one, or the integration branch is protected
+- someone else is working in the repo too: other people (`git shortlog -sn --since="2 months ago" HEAD`) or another agent right now
+- it's an experiment that may be thrown away, or it would leave the integration branch broken for a while
+
+Name it `feat|fix/<issue-id>-slug` (lowercase id, e.g. `fix/app-91-login-fade`; no issue → just the slug). Commit each finished step, keep it pushed, and delete it as soon as it's merged.
+
+One checkout: `git switch`. No worktrees unless the user asks for parallel work.
 
 ## Commits
 
@@ -62,6 +73,8 @@ Don't commit when: the user says not to; it's an experiment or throwaway spike; 
 
 The user is happy ("lock it in", "I'm happy with this"). Don't ask again; finish it.
 
+**Work on the integration branch** → commit what's left and push. Repo has CI → `gh run watch <id> --exit-status`, and fix what fails.
+
 **Feature branch on GitHub**
 1. Commit and push what's left. Open a PR into the integration branch if missing: `gh pr create --base <branch>`. Title = one conventional commit, ending with the issue ID if there is one, e.g. `(APP-91)`.
 2. Repo has PR checks → `gh pr checks <n> --watch --fail-fast` and merge only when they pass. "No checks reported" just after a push → they haven't started; wait a few seconds and retry. Failed because of this change → fix it. Failed for an unrelated reason → tell the user before merging.
@@ -69,9 +82,9 @@ The user is happy ("lock it in", "I'm happy with this"). Don't ask again; finish
 
 **Feature branch, no GitHub remote** → `git merge --no-ff` into the integration branch.
 
-**Work directly on the integration branch** → commit and push.
+After merging a branch: `git switch` to the integration branch, `git pull --ff-only`, delete the local branch.
 
-Then: `git switch` to the integration branch, `git pull --ff-only`, delete the local branch, close the issue. No archive tags. Merging never releases by itself.
+Then close the issue. No archive tags. Merging never releases by itself.
 
 **First PR in a GitHub repo the user owns** → allow merge commits only and auto-delete merged branches:
 
