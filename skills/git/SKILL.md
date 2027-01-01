@@ -40,20 +40,25 @@ Not projects, so no repo: dotfiles and system config, one-off scripts and scratc
 
 ## Where work goes
 
-Straight on the integration branch, whatever the size. No branch and no PR: with one person and one agent, they only add steps.
+Small and simple (a tweak, a fix, docs, taking something out) → straight on the integration branch. No branch, no PR.
+
+Make a branch when the work is worth keeping separate:
+
+- Different things are in progress at once, whether that's you, another agent or another person. Signs: uncommitted changes you didn't make, or a branch updated in the last day.
+- It's big enough to take a while, or it would leave the integration branch broken in between.
+- It's an experiment that may be thrown away.
+- The user or the repo's rules ask for one, or the integration branch is protected.
+
+On the integration branch:
 
 - Commit and push each finished step. What the user is still reviewing stays uncommitted until they approve it or say lock it in.
 - Pushing would put it live (the host deploys from this branch) → commit, but push only once they're happy.
 
-Make a branch only when:
+On a branch:
 
-- the user or the repo's rules ask for one, or the integration branch is protected
-- someone else is working in the repo too: other people (`git shortlog -sn --since="2 months ago" HEAD`) or another agent right now
-- it's an experiment that may be thrown away, or it would leave the integration branch broken for a while
-
-Name it `feat|fix/<issue-id>-slug` (lowercase id, e.g. `fix/app-91-login-fade`; no issue → just the slug). Commit each finished step, keep it pushed, and delete it as soon as it's merged.
-
-One checkout: `git switch`. No worktrees unless the user asks for parallel work.
+- Name it `feat|fix/<issue-id>-slug` (lowercase id, e.g. `fix/app-91-login-fade`; no issue → just the slug).
+- Commit each finished step and keep it pushed. Follow-ups to the same work stay on it. Delete it as soon as it's merged.
+- Alone in this checkout → `git switch`. Another agent is using it right now → `git worktree add ../<repo>-<slug> -b <branch>`, because switching would change its files too. Remove the worktree after merging.
 
 ## Commits
 
