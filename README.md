@@ -5,7 +5,7 @@
 Paste this prompt into your coding agent:
 
 ```text
-Set up Abran's skills from https://github.com/abran-labs/skills for all my projects.
+Set up AbranLabs's skills from https://github.com/abran-labs/skills for all my projects.
 ```
 
 ## All skills
